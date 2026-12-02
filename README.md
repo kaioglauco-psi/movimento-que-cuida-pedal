@@ -3,7 +3,7 @@ Cole o texto abaixo no arquivo `README.md` do seu repositório (só troque `[SEU
 ```markdown
 # Pedal Ver-o-Peso (Projeto Movimento que Cuida)
 
-Aplicação web audiovisual e lúdica desenvolvida para o projeto de pesquisa **"A Tecnologia e a Ludicidade como Fatores Motivacionais no Pós-Operatório Cardiológico: Movimento que Cuida"**, vinculada à Clínica Cirúrgica da Fundação Pública Estadual Hospital de Clínicas Gaspar Vianna (FPEHCGV), em Belém (PA).
+Aplicação web visual e lúdica desenvolvida para o projeto de pesquisa **"A Tecnologia e a Ludicidade como Fatores Motivacionais no Pós-Operatório Cardiológico: Movimento que Cuida"**, vinculada à Clínica Cirúrgica da Fundação Pública Estadual Hospital de Clínicas Gaspar Vianna (FPEHCGV), em Belém (PA).
 
 ## Demonstração online
 
